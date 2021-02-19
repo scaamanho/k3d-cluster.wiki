@@ -78,7 +78,7 @@ now open URL:
 
 and use Token to login
 
-![K8S Dashboard](assets/k8s-dashboard.png)
+![K8S Dashboard](https://raw.githubusercontent.com/scaamanho/k3d-cluster/master/assets/k8s-dashboard.png)
 
 
 ### Deploy Prometheus & Grafana
@@ -123,7 +123,7 @@ Once all is installed we can retrieve Grafana credentials to login with `admin` 
 
 Now we can access Grafana and configure prometheus as  datasource for cluster metrics
 
-![Grafana Configuration](assets/grafana-config.png)
+![Grafana Configuration](https://raw.githubusercontent.com/scaamanho/k3d-cluster/master/assets/grafana-config.png)
 
 ### Deploy portainer
 
