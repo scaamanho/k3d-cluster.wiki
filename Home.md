@@ -3,7 +3,7 @@ Welcome to the k3d-cluster wiki!
 
 
 ```sh
-> k3d cluster create dev-cluster \
+> k3d cluster create test-cluster \
 --api-port 6443 \
 --port 8443:443@loadbalancer  \
 --port 8080:80@loadbalancer \
