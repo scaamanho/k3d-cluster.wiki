@@ -10,7 +10,7 @@ Crete a directory in your host where Kubernetes cluster will be persist data
 
 **NOTE**: **`Master`** and **`Workers`** nodes are renamed to **`Server`** and **`Agents`** resp.
 
-![LoadBalancer Cluster](assets/k3d-cluster.webp)
+![LoadBalancer Cluster](https://raw.githubusercontent.com/scaamanho/k3d-cluster/master/assets/k3d-cluster.webp)
 
 Create a Kubernetes Cluster.
 For this sample will keep cluster simple but you can set "any number" of agents and workers, the limits is comon sense and your memory.
@@ -49,7 +49,7 @@ Once cluster is created we can `start`, `stop` or even `delete` them
 
 ### Mange cluser nodes
 
-![LoadBalancer Cluster](assets/k3d-cluster-multi.webp)
+![LoadBalancer Cluster](https://raw.githubusercontent.com/scaamanho/k3d-cluster/master/assets/k3d-cluster-multi.webp)
 
 #### List cluster nodes
 
