@@ -8,5 +8,5 @@ Welcome to the k3d-cluster wiki!
 --port 8443:443@loadbalancer  \
 --port 8080:80@loadbalancer \
 --volume $(pwd)/k3dvol:/tmp/k3dvol \
---servers 1 --agents 3
+--servers 3 --agents 3
 ```
